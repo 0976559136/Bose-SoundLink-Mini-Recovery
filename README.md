@@ -50,6 +50,8 @@ The [SHA-256 checksum](downloads/SHA256SUMS.txt) is provided for checking the do
 
 ## Connect and diagnose
 
+![TAP UART Pinout](Bose_Mini_I_TAP_Pinout.png)
+
 Use the [connection guide](docs/CONNECTION.md), which identifies the four service pads and the separate +12 V contact. Verify signal levels and pin orientation before wiring. Use a compatible TTL UART adapter; do not connect its power wire or a direct RS-232 interface. Micro-USB is a different port and is not supported by this tool.
 
 Choose your COM port, connect, run Diagnostics, and save a report. If the firmware is unsupported, the code is unknown, or the responses fail the test profile, stop and investigate. A blank error response alone does not establish that the stored fault is absent.
